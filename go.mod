@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/xmidt-syslog-bridge instead.
 module github.com/xmidt-org/xmidt-syslog-bridge
 
 go 1.27.1
